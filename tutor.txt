@@ -1,0 +1,5 @@
+nano controltermux.py
+
+chmod +x controltermux.py
+
+python controltermux.py
